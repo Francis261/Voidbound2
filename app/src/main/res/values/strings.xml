@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Voidbound</string>
+    <string name="tagline">THE UNIVERSE IS DARK. YOUR LIGHT IS ALL YOU HAVE.</string>
+    <string name="action_continue">CONTINUE</string>
+    <string name="action_new_game">NEW GAME</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_inventory">GEAR</string>
+    <string name="action_save_quit">SAVE &amp; EXIT</string>
+    <string name="action_interact">ACT</string>
+    <string name="action_jump">JUMP</string>
+    <string name="action_run">RUN</string>
+    <string name="action_pulse">PULSE</string>
+    <string name="action_lamp">LAMP</string>
+    <string name="title_paused">PAUSED</string>
+    <string name="title_portal_gate">PORTAL NEXUS</string>
+    <string name="title_game_over">LIGHT EXTINGUISHED</string>
+    <string name="action_respawn">RELIGHT</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_inventory">Open inventory and upgrades</string>
+    <string name="cd_lamp_mode">Cycle lamp intensity</string>
+    <string name="cd_pulse">Emit light pulse attack</string>
+    <string name="cd_jump">Jump</string>
+    <string name="cd_run">Sprint toggle</string>
+    <string name="cd_interact">Interact with nearby object</string>
+    <string name="cd_close">Close panel</string>
+</resources>

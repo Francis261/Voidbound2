@@ -1,0 +1,6 @@
+{
+  "name": "Voidbound",
+  "description": "A 3D atmospheric planetary exploration, survival, and adventure game where your dynamic handheld lamp reveals the darkness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
